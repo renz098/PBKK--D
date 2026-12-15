@@ -31,7 +31,6 @@ memverifikasi pembayaran dan mengirim paket.
 | `completed` | Pesanan selesai | Operator menandai selesai |
 | `cancelled` | Pesanan dibatalkan | Admin membatalkan |
 
-## 7. Alur Lengkap Singkat
 
 | No| Aksi | Oleh | Kode |
 |---|---|---|---|
