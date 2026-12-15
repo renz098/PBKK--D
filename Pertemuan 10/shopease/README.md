@@ -4,7 +4,7 @@
 ## 1. Identitas Proyek
 
 
-|---|---|
+
 | Nama | **Haenu Narendra Ramadhani** |
 | NRP | **5025231272** |
 | Kelas | **PBKK D** |
