@@ -36,39 +36,4 @@ Ada tiga peran dengan hak akses berbeda:
 
 ---
 
-## 5. Struktur Project
-
-```text
-shopease/
-├── app/
-│   ├── Config/
-│   │   ├── Routes.php        map route seluruh URL
-│   │   ├── Filters.php       filter + CSRF global
-│   │   └── Pager.php         template pagination Bootstrap
-│   ├── Controllers/
-│   │   ├── HomeController.php         beranda, about, contact
-│   │   ├── AuthController.php         login, register, logout
-│   │   ├── ProductController.php      katalog + detail
-│   │   ├── CartController.php         keranjang
-│   │   ├── CheckoutController.php     checkout + transaksi
-│   │   ├── OrderController.php        riwayat, detail, unggah bukti
-│   │   └── Admin/                     tujuh controller area admin
-│   ├── Filters/
-│   │   ├── AuthFilter.php    login + peran, 403 bila ditolak
-│   │   └── GuestFilter.php   halaman login hanya untuk tamu
-│   ├── Models/               sepuluh model, satu tabel per model
-│   ├── Views/
-│   │   ├── layouts/          main.php (publik), admin.php (sidebar)
-│   │   ├── partials/         navbar, flash, footer, product_card, pager
-│   │   ├── frontend/         home, about, contact, catalog, detail
-│   │   ├── auth/             login, register
-│   │   ├── cart/, checkout/, orders/
-│   │   ├── admin/            dashboard, categories, products, orders, payments, reports
-│   │   └── errors/html/      error_403.php, error_404.php
-│   ├── Helpers/shopease_helper.php   rupiah, label status, badge, URL gambar
-│   └── Database/{Migrations,Seeds}
-├── database/db_shopease.sql   hasil ekspor database
-├── public/
-    ├── assets/               bootstrap, chart.js, app.css (lokal)
-    └── uploads/products/     gambar produk
 
