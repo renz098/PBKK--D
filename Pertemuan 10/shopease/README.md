@@ -3,13 +3,12 @@
 
 ## 1. Identitas Proyek
 
-| Item | Keterangan |
+
 |---|---|
 | Nama | **Haenu Narendra Ramadhani** |
 | NRP | **5025231272** |
 | Kelas | **PBKK D** |
-| Framework | CodeIgniter 4.7.6 (PHP 8.4) |
-| Database | MySQL |
+
 
 
 ---
