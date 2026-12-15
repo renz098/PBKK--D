@@ -1,19 +1,11 @@
 # ShopEase
 ---
 
-## 1. Identitas Proyek
-
-
-
-| Nama | **Haenu Narendra Ramadhani** |
-| NRP | **5025231272** |
-| Kelas | **PBKK D** |
-
+Nama : Haenu Narendra Ramadhani
+NRP  : 5025231272
 
 
 ---
-
-## 2. Sekilas ShopEase
 
 ShopEase adalah aplikasi toko online sederhana. Pembeli membuka katalog, mencari
 produk, memasukkan barang ke keranjang, lalu checkout. Setelah pesanan dibuat,
@@ -31,11 +23,8 @@ Ada tiga peran dengan hak akses berbeda:
 
 ---
 
-
-
 ---
 
-## 4. Penjelasan
 
 | Layer | Berkas | Tugas |
 |---|---|---|
