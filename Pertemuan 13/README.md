@@ -1,7 +1,6 @@
 ```
-Nama: Christina Tan
-NRP: 5025241060
-Kelas: PBKK D
+Nama: Haenu Narendra R.
+NRP: 5025231272
 ```
 
 Memulai project:
@@ -26,6 +25,3 @@ Route::get('/', function () {
     return view('hello');
 });
 ```
-
-Hasil:
-![](../week13/screenshots/image.png)
